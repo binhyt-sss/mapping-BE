@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+ui/.venv
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Docker/local deployment files
+Dockerfile*
+docker-compose*.yml
+docker-compose*.yaml
+.dockerignore
+
+test/
+.claude/
+kafka_publisher_case.py
+tests/

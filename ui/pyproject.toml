@@ -1,0 +1,17 @@
+[project]
+name = "src-ui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "opencv-python-headless>=4.10.0",
+    "pandas>=2.2.0",
+    "pillow>=10.0.0",
+    "plotly>=5.18.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "streamlit==1.32.0",
+    "streamlit-drawable-canvas==0.9.3",
+    "loguru>=0.7.0",
+]
